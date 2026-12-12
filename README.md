@@ -12,7 +12,8 @@
 
 ### Certificate
 
-- SQLD, ADsP 취득 `(26.12)`
+- SQLD 제63회 합격 `(26.12)`
+- ADsP 제51회 합격 `(26.12)`
 
 ### Projects
 
