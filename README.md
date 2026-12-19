@@ -19,8 +19,8 @@
 
 - [VIDI](https://github.com/EWHA-VIDI) - 댓글 속에 숨은 조직적 바이럴을 찾아내는 탐지 서비스 `(26.09 ~ ing)`
 - [ZeroPick](https://github.com/ecc2team/Backend) - 제로·저당 식품을 성분까지 한눈에 비교하는 정보 플랫폼 `(26.07 ~ 26.08)`
-- [nanoGPT-Korean](https://github.com/mirikim404/nanogpt-korean-experiment) - 트랜스포머를 직접 조립해 한국어로 학습시킨 GPT `(26.08)`
-- [StudyLoop](https://github.com/mirikim404/study-loop) - 오늘 할 일이 그대로 학습노트가 되는 공부 루틴 웹앱 `(26.07)`
+- [nanoGPT-Korean](https://github.com/mirikim404/nanogpt-korean-experiment) - 트랜스포머를 직접 조립해 한국어로 학습시킨 GPT `(26.07 ~ 26.08)`
+- [StudyLoop](https://github.com/mirikim404/study-loop) - 오늘 할 일이 그대로 학습노트가 되는 공부 루틴 웹앱 `(26.05 ~ 26.07)`
 - [My Trip Router](https://github.com/mirikim404/my-trip-router) - 가고 싶은 곳만 담으면 최적 동선을 그려주는 여행 플래너 `(26.09)`
 
 ### Interest
